@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.hi
+*.o
+funcional/CuadreCaja
+.venv/

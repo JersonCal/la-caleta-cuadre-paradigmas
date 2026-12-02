@@ -1,0 +1,4 @@
+egreso_id,monto,motivo,aprobado
+E01,35,Compra de hielo,SI
+E02,120,Pago gas balon,SI
+E03,650,Adelanto a proveedor de carnes,NO
