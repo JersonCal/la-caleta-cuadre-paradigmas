@@ -1,5 +1,7 @@
 # Cuadre de caja - La Caleta del Toro Loco
 
+Abrir Google Colab: https://colab.research.google.com/github/JersonCal/la-caleta-cuadre-paradigmas/blob/main/ProyectoFinal_Colab.ipynb
+
 Proyecto final del curso Lenguajes de Programación (UTP).
 
 Sistema de cuadre de caja de un turno del restaurante La Caleta del Toro Loco usando tres paradigmas:
