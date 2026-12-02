@@ -22,6 +22,6 @@ swipl logico/reglas.pl
 ```
 
 En línea:
-- Haskell Playground: pegar `funcional/CuadreCaja_Playground.hs`
-- SWISH: pegar `logico/swish_completo.pl` y consultar `reporte.`
-- Google Colab: abrir `ProyectoFinal_Colab.ipynb`
+- Haskell Playground: `funcional/CuadreCaja_Playground.hs`
+- SWISH: `logico/swish_completo.pl` y consultar `reporte.`
+- Google Colab:  `ProyectoFinal_Colab.ipynb`
